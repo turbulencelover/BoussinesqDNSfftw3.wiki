@@ -61,9 +61,9 @@ The Brunt-Vaisala frequency *bf* $N = (gb/\rho_0)^{1/2}$ and Coriolis parameter 
 ```
 The code uses hyperviscosity and hyperdiffusion to dissipate energy at small scales. The dissipation operators are
 
-$D_u = −\nu \Nabla^{ilap2}_h u,$
+$D_u = −\nu \nabla^{ilap2}_h u,$
 
-$ D_b = −\kappa \Nabla^{ilap2}_h b.$
+$D_b = −\kappa \nabla^{ilap2}_h b.$
 
 *ilap* sets the power of hyperviscosity of the Laplacian. For *ilap*=2, the regular Boussinesq equations are set.
 
