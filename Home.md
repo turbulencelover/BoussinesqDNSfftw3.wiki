@@ -1,5 +1,22 @@
 Welcome to the BoussinesqDNSfftw3 wiki!
 
+This is a Boussinesq solver, the code was originally written by Peter Bartello and then rewritten by Michael Waite.
+
+The code solves the Boussinesq equations on an $f$-plane with constant buoyancy frequency $N$:
+
+$\frac{D\mathbf{u}}{Dt}+f\mathbf{z}\times\mathbf{u}=-\nabla p +b \mathbf{\hat{z}}+\mathbf{F}_u+\mathbf{D}_u$, 
+
+$\frac{Db}{Dt}+N^2w=F_b+D_b$, 
+
+$\nabla \cdot \mathbf{u}=0$,
+
+where $u$ is the velocity, $p$ is the pressure scaled by a reference density, $b$ is the buoyancy, $\mathbf{F}_u$ and $F_b$ are the velocity and buoyancy forcing, and $\mathbf{D}_u$ and $D_b$ are the diffusion.
+
+The domain is triply periodic and the equations are solved in the spectral domain.
+
+
+
+
 # Scripts and dependencies
 
 ## *param.F90*:
